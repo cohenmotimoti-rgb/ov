@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Backups of earlier versions (kept on disk, not in git)
+old/
+
+# NVIDIA's local Isaac Sim asset pack (9.7 GB, NVIDIA license; download it again instead)
+omniverse_assets/
+
+# Profiling output (see plan.md, Real time and performance)
+profile*.svg
+trace*.gz
+trace*.json*
+
+# Editors and logs
+*.log
+*.swp
+*~
+.vscode/
